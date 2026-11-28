@@ -1,6 +1,6 @@
 {
   "date": "2026-11-25",
-  "receivedAt": "2026-11-28T15:32:47.047Z",
+  "receivedAt": "2026-11-28T17:52:32.869Z",
   "source": "healthpipe",
   "steps": 9030,
   "activeEnergy": 715.5619999999994,
@@ -8,6 +8,7 @@
   "exerciseMinutes": 53,
   "distanceKm": 7.087721634376678,
   "walkingHeartRateAvg": 113,
+  "hrv": 32.296515878895484,
   "heartRateAvg": 89.8745961130277,
   "heartRateMin": 61.99999999999999,
   "heartRateMax": 142,
@@ -16,11 +17,14 @@
   "hrZone3Min": 3.8,
   "hrZone4Min": 0,
   "hrZone5Min": 0,
+  "standHours": 13,
+  "activeEnergyGoal": 360,
+  "exerciseMinutesGoal": 30,
+  "standHoursGoal": 6,
   "extra": {
     "PhysicalEffort": 1.98
   },
   "restingHeartRate": 68,
-  "hrv": 32.296515878895484,
   "standMinutes": 149,
   "flightsClimbed": 4,
   "daylightMinutes": 76,
@@ -32,10 +36,6 @@
   "workoutMinutes": 43.40758004983267,
   "workoutEnergy": 274.9458579511251,
   "workoutDistanceKm": 1.2081203022003173,
-  "activeEnergyGoal": 360,
-  "exerciseMinutesGoal": 30,
-  "standHours": 13,
-  "standHoursGoal": 6,
   "workoutType": "Walking,Elliptical,Cycling,CoreTraining",
   "workoutStrains": [
     {

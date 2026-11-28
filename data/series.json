@@ -47161,7 +47161,7 @@
     },
     {
       "date": "2026-11-25",
-      "receivedAt": "2026-11-28T15:32:47.047Z",
+      "receivedAt": "2026-11-28T17:52:32.869Z",
       "source": "healthpipe",
       "steps": 9030,
       "activeEnergy": 715.5619999999994,
@@ -47169,6 +47169,7 @@
       "exerciseMinutes": 53,
       "distanceKm": 7.087721634376678,
       "walkingHeartRateAvg": 113,
+      "hrv": 32.296515878895484,
       "heartRateAvg": 89.8745961130277,
       "heartRateMin": 61.99999999999999,
       "heartRateMax": 142,
@@ -47177,11 +47178,14 @@
       "hrZone3Min": 3.8,
       "hrZone4Min": 0,
       "hrZone5Min": 0,
+      "standHours": 13,
+      "activeEnergyGoal": 360,
+      "exerciseMinutesGoal": 30,
+      "standHoursGoal": 6,
       "extra": {
         "PhysicalEffort": 1.98
       },
       "restingHeartRate": 68,
-      "hrv": 32.296515878895484,
       "standMinutes": 149,
       "flightsClimbed": 4,
       "daylightMinutes": 76,
@@ -47193,10 +47197,6 @@
       "workoutMinutes": 43.40758004983267,
       "workoutEnergy": 274.9458579511251,
       "workoutDistanceKm": 1.2081203022003173,
-      "activeEnergyGoal": 360,
-      "exerciseMinutesGoal": 30,
-      "standHours": 13,
-      "standHoursGoal": 6,
       "workoutType": "Walking,Elliptical,Cycling,CoreTraining",
       "workoutStrains": [
         {
@@ -47227,7 +47227,7 @@
     },
     {
       "date": "2026-11-26",
-      "receivedAt": "2026-11-28T15:32:47.183Z",
+      "receivedAt": "2026-11-28T17:52:32.920Z",
       "source": "healthpipe",
       "steps": 10544,
       "activeEnergy": 783.2249999999996,
@@ -47237,7 +47237,9 @@
       "flightsClimbed": 5,
       "distanceKm": 8.81540695462632,
       "daylightMinutes": 104,
+      "restingHeartRate": 79,
       "walkingHeartRateAvg": 109,
+      "hrv": 51.52017285867258,
       "walkingSpeed": 1.210921052631579,
       "walkingStepLength": 70.32894736842107,
       "walkingAsymmetryPct": 0.010869565217391302,
@@ -47250,6 +47252,7 @@
       "hrZone3Min": 0,
       "hrZone4Min": 0,
       "hrZone5Min": 0,
+      "standHours": 12,
       "sleepHours": 1.9058088888888889,
       "sleepCoreHours": 0,
       "sleepDeepHours": 0,
@@ -47257,29 +47260,27 @@
       "sleepAwakeHours": 0.11701805555555556,
       "sleepInBedHours": 2.0228269444444447,
       "sleepEfficiency": 0.942151227579335,
+      "activeEnergyGoal": 360,
+      "exerciseMinutesGoal": 30,
+      "standHoursGoal": 6,
       "extra": {
         "sleepStartMin": -198.36346666666665,
         "sleepEndMin": -76.99385,
+        "hrvAllDay": 22.731474801951308,
+        "hrvSleep": 51.52017285867258,
         "sleepHeartRateMin": 61.99999999999999,
         "sleepHeartRateAvg": 70.50487166184645,
         "PhysicalEffort": 3.853,
         "StairAscentSpeed": 0.208,
         "StairDescentSpeed": 0.263,
-        "hrvSleep": 51.52017285867258,
-        "hrvAllDay": 22.731474801951308
+        "HeadphoneAudioExposure": 49.249
       },
       "vo2max": 41.62,
-      "hrv": 51.52017285867258,
-      "activeEnergyGoal": 360,
-      "exerciseMinutesGoal": 30,
-      "standHours": 12,
-      "standHoursGoal": 6,
-      "weightKg": 94,
-      "restingHeartRate": 79
+      "weightKg": 94
     },
     {
       "date": "2026-11-27",
-      "receivedAt": "2026-11-28T15:32:47.275Z",
+      "receivedAt": "2026-11-28T17:52:32.946Z",
       "source": "healthpipe",
       "steps": 6997,
       "activeEnergy": 419.51300000000015,
@@ -47289,6 +47290,7 @@
       "flightsClimbed": 5,
       "distanceKm": 5.734540393578121,
       "daylightMinutes": 28,
+      "restingHeartRate": 68,
       "walkingHeartRateAvg": 114,
       "hrv": 38.16011871852595,
       "respiratoryRate": 21,
@@ -47310,11 +47312,11 @@
       "standHoursGoal": 6,
       "extra": {
         "PhysicalEffort": 3.971,
-        "HKDataTypeIdentifierHeartbeatSeries": 22,
         "StairAscentSpeed": 0.252,
-        "StairDescentSpeed": 0.365
-      },
-      "restingHeartRate": 68
+        "StairDescentSpeed": 0.365,
+        "HeadphoneAudioExposure": 62.783,
+        "HKDataTypeIdentifierHeartbeatSeries": 22
+      }
     },
     {
       "date": "2026-11-28",

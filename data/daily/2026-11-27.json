@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "receivedAt": "2026-11-28T15:32:47.275Z",
+  "receivedAt": "2026-11-28T17:52:32.946Z",
   "source": "healthpipe",
   "steps": 6997,
   "activeEnergy": 419.51300000000015,
@@ -10,6 +10,7 @@
   "flightsClimbed": 5,
   "distanceKm": 5.734540393578121,
   "daylightMinutes": 28,
+  "restingHeartRate": 68,
   "walkingHeartRateAvg": 114,
   "hrv": 38.16011871852595,
   "respiratoryRate": 21,
@@ -31,9 +32,9 @@
   "standHoursGoal": 6,
   "extra": {
     "PhysicalEffort": 3.971,
-    "HKDataTypeIdentifierHeartbeatSeries": 22,
     "StairAscentSpeed": 0.252,
-    "StairDescentSpeed": 0.365
-  },
-  "restingHeartRate": 68
+    "StairDescentSpeed": 0.365,
+    "HeadphoneAudioExposure": 62.783,
+    "HKDataTypeIdentifierHeartbeatSeries": 22
+  }
 }
