@@ -47320,7 +47320,7 @@
     },
     {
       "date": "2026-11-28",
-      "receivedAt": "2026-11-29T15:54:41.732Z",
+      "receivedAt": "2026-11-29T15:54:56.001Z",
       "source": "healthpipe",
       "steps": 7524,
       "activeEnergy": 1258.787999999999,
@@ -47377,7 +47377,7 @@
     },
     {
       "date": "2026-11-29",
-      "receivedAt": "2026-11-29T15:54:42.034Z",
+      "receivedAt": "2026-11-29T15:54:56.253Z",
       "source": "healthpipe",
       "steps": 2277,
       "activeEnergy": 251.32,
