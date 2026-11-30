@@ -47227,7 +47227,7 @@
     },
     {
       "date": "2026-11-26",
-      "receivedAt": "2026-11-30T17:56:15.263Z",
+      "receivedAt": "2026-11-30T17:56:44.312Z",
       "source": "healthpipe",
       "steps": 10544,
       "activeEnergy": 783.2249999999996,
@@ -47320,7 +47320,7 @@
     },
     {
       "date": "2026-11-28",
-      "receivedAt": "2026-11-30T17:56:29.870Z",
+      "receivedAt": "2026-11-30T17:56:44.534Z",
       "source": "healthpipe",
       "steps": 7524,
       "activeEnergy": 1473.0234240250963,
@@ -47384,21 +47384,35 @@
     },
     {
       "date": "2026-11-29",
-      "receivedAt": "2026-11-30T17:56:15.893Z",
+      "receivedAt": "2026-11-30T17:56:44.648Z",
       "source": "healthpipe",
       "steps": 2277,
-      "activeEnergy": 251.32,
+      "activeEnergy": 305.1230000000005,
       "basalEnergy": 1432.24,
-      "exerciseMinutes": 9,
+      "exerciseMinutes": 14,
       "standMinutes": 41,
       "distanceKm": 2.08,
       "daylightMinutes": 113,
+      "hrv": 25.771575,
       "walkingSpeed": 1.272,
       "walkingStepLength": 74.4,
       "walkingAsymmetryPct": 0,
       "walkingDoubleSupportPct": 0.28075,
+      "heartRateAvg": 87.79044745762712,
+      "heartRateMin": 64,
+      "heartRateMax": 148,
+      "hrZone1Min": 272.7,
+      "hrZone2Min": 2.4,
+      "hrZone3Min": 8,
+      "hrZone4Min": 0,
+      "hrZone5Min": 0,
+      "standHours": 7,
+      "activeEnergyGoal": 360,
+      "exerciseMinutesGoal": 30,
+      "standHoursGoal": 6,
       "extra": {
-        "PhysicalEffort": 3.663
+        "PhysicalEffort": 3.663,
+        "HeadphoneAudioExposure": 38.798
       }
     }
   ]
