@@ -41533,6 +41533,38 @@
           "weight": 0.15
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "chronologicalAge": 26,
+      "biologicalAge": 41,
+      "deltaYears": 15,
+      "markers": [
+        {
+          "marker": "VO2max (cardio fitness)",
+          "value": 41.62,
+          "markerAge": 23.800000000000026,
+          "weight": 0.3
+        },
+        {
+          "marker": "Walking speed (gait)",
+          "value": 1.1892379920389209,
+          "markerAge": 62.050800530738606,
+          "weight": 0.2
+        },
+        {
+          "marker": "Heart rate variability",
+          "value": 34.032886491218804,
+          "markerAge": 48.52444786968742,
+          "weight": 0.2
+        },
+        {
+          "marker": "Resting heart rate",
+          "value": 72.625,
+          "markerAge": 65.41666666666667,
+          "weight": 0.15
+        }
+      ]
     }
   ]
 }
