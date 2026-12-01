@@ -47426,10 +47426,10 @@
     },
     {
       "date": "2026-12-01",
-      "receivedAt": "2026-12-01T04:18:20.188Z",
+      "receivedAt": "2026-12-01T04:18:34.503Z",
       "source": "healthpipe",
       "steps": 53,
-      "activeEnergy": 23.53,
+      "activeEnergy": 41.43,
       "distanceKm": 0.05
     }
   ]
