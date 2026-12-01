@@ -41548,8 +41548,8 @@
         },
         {
           "marker": "Walking speed (gait)",
-          "value": 1.147767292216342,
-          "markerAge": 64.81551385224387,
+          "value": 1.1747529171378168,
+          "markerAge": 63.01647219081221,
           "weight": 0.2
         },
         {
@@ -41560,8 +41560,8 @@
         },
         {
           "marker": "Resting heart rate",
-          "value": 71.77777777777779,
-          "markerAge": 62.59259259259262,
+          "value": 69.23809523809524,
+          "markerAge": 51.190476190476204,
           "weight": 0.15
         }
       ]
