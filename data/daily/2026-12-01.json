@@ -1,7 +1,8 @@
 {
   "date": "2026-12-01",
-  "receivedAt": "2026-12-01T04:18:05.311Z",
+  "receivedAt": "2026-12-01T04:18:20.188Z",
   "source": "healthpipe",
   "steps": 53,
+  "activeEnergy": 23.53,
   "distanceKm": 0.05
 }
