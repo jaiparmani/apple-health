@@ -1,10 +1,10 @@
 {
   "date": "2026-11-29",
-  "receivedAt": "2026-11-30T17:57:50.137Z",
+  "receivedAt": "2026-12-01T04:18:49.091Z",
   "source": "healthpipe",
   "steps": 6993,
   "activeEnergy": 305.1230000000005,
-  "basalEnergy": 1432.24,
+  "basalEnergy": 2435.58,
   "exerciseMinutes": 14,
   "standMinutes": 41,
   "distanceKm": 5.59,
