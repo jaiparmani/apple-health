@@ -1,12 +1,12 @@
 {
   "date": "2026-11-29",
-  "receivedAt": "2026-12-01T04:18:49.091Z",
+  "receivedAt": "2026-12-01T04:19:04.177Z",
   "source": "healthpipe",
   "steps": 6993,
   "activeEnergy": 305.1230000000005,
   "basalEnergy": 2435.58,
   "exerciseMinutes": 14,
-  "standMinutes": 41,
+  "standMinutes": 137,
   "distanceKm": 5.59,
   "distanceCyclingKm": 1.8,
   "daylightMinutes": 113,
@@ -28,7 +28,7 @@
   "exerciseMinutesGoal": 30,
   "standHoursGoal": 6,
   "extra": {
-    "PhysicalEffort": 3.663,
+    "PhysicalEffort": 3.67,
     "HeadphoneAudioExposure": 38.798
   }
 }
