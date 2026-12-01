@@ -1,15 +1,66 @@
 {
   "date": "2026-11-30",
-  "receivedAt": "2026-12-01T04:19:04.244Z",
+  "receivedAt": "2026-12-01T04:19:39.885Z",
   "source": "healthpipe",
   "steps": 7065,
-  "activeEnergy": 960.18,
+  "activeEnergy": 957.8839098683277,
   "basalEnergy": 2258.23,
   "exerciseMinutes": 84,
   "standMinutes": 182,
   "flightsClimbed": 6,
   "distanceKm": 5.68,
+  "daylightMinutes": 85,
+  "restingHeartRate": 63,
+  "walkingHeartRateAvg": 106,
+  "hrv": 31.407962499999996,
+  "respiratoryRate": 18,
+  "walkingSpeed": 1.2224137931034484,
+  "walkingStepLength": 69.65517241379311,
+  "walkingAsymmetryPct": 0.00818181818181818,
+  "walkingDoubleSupportPct": 0.28848,
+  "heartRateAvg": 114.67905802348335,
+  "heartRateMin": 51,
+  "heartRateMax": 148,
+  "hrZone1Min": 622,
+  "hrZone2Min": 70.2,
+  "hrZone3Min": 6.8,
+  "hrZone4Min": 0,
+  "hrZone5Min": 0,
+  "standHours": 11,
+  "workoutCount": 3,
+  "workoutMinutes": 73,
+  "workoutEnergy": 549.9,
+  "workoutType": "TraditionalStrengthTraining,CoreTraining,Cycling",
+  "workoutStrains": [
+    {
+      "type": "Cycling",
+      "strain": 1.9,
+      "minutes": 10.1,
+      "avgHR": 115.9
+    },
+    {
+      "type": "TraditionalStrengthTraining",
+      "strain": 8.5,
+      "minutes": 52.7,
+      "avgHR": 120.1
+    },
+    {
+      "type": "CoreTraining",
+      "strain": 2,
+      "minutes": 10.2,
+      "avgHR": 120.5
+    }
+  ],
+  "activeEnergyGoal": 360,
+  "exerciseMinutesGoal": 30,
+  "standHoursGoal": 6,
   "extra": {
-    "PhysicalEffort": 3.678
+    "PhysicalEffort": 3.664,
+    "WorkoutEffortScore": 6,
+    "EstimatedWorkoutEffortScore": 2,
+    "StairAscentSpeed": 0.276,
+    "StairDescentSpeed": 0.255,
+    "AppleSleepingBreathingDisturbances": 11.358,
+    "HeadphoneAudioExposure": 53.427
   }
 }
