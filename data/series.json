@@ -47487,7 +47487,7 @@
     },
     {
       "date": "2026-12-01",
-      "receivedAt": "2026-12-04T19:16:37.551Z",
+      "receivedAt": "2026-12-04T19:16:52.028Z",
       "source": "healthpipe",
       "steps": 7603,
       "activeEnergy": 703.9759999999981,
@@ -47667,7 +47667,7 @@
     },
     {
       "date": "2026-12-04",
-      "receivedAt": "2026-12-04T19:16:37.793Z",
+      "receivedAt": "2026-12-04T19:16:52.187Z",
       "source": "healthpipe",
       "steps": 4310,
       "activeEnergy": 818.6610175596354,
@@ -47722,8 +47722,22 @@
     },
     {
       "date": "2026-12-05",
-      "receivedAt": "2026-12-04T19:15:16.903Z",
-      "source": "healthpipe"
+      "receivedAt": "2026-12-04T19:16:52.278Z",
+      "source": "healthpipe",
+      "activeEnergy": 20.521,
+      "heartRateAvg": 70,
+      "heartRateMin": 69,
+      "heartRateMax": 71,
+      "hrZone1Min": 3,
+      "hrZone2Min": 0,
+      "hrZone3Min": 0,
+      "hrZone4Min": 0,
+      "hrZone5Min": 0,
+      "exerciseMinutes": 0,
+      "standHours": 1,
+      "activeEnergyGoal": 360,
+      "exerciseMinutesGoal": 30,
+      "standHoursGoal": 6
     }
   ]
 }
