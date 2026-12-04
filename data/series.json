@@ -47487,15 +47487,15 @@
     },
     {
       "date": "2026-12-01",
-      "receivedAt": "2026-12-01T05:55:29.175Z",
+      "receivedAt": "2026-12-04T19:15:16.626Z",
       "source": "healthpipe",
-      "steps": 1798,
+      "steps": 7603,
       "activeEnergy": 349.9479999999998,
       "basalEnergy": 1029.36,
       "exerciseMinutes": 48,
       "standMinutes": 31,
       "flightsClimbed": 1,
-      "distanceKm": 1.47,
+      "distanceKm": 5.96,
       "daylightMinutes": 17,
       "restingHeartRate": 54,
       "walkingHeartRateAvg": 112.5,
@@ -47558,6 +47558,32 @@
         "StairAscentSpeed": 0.245,
         "StairDescentSpeed": 0.25
       }
+    },
+    {
+      "date": "2026-12-02",
+      "receivedAt": "2026-12-04T19:15:16.716Z",
+      "source": "healthpipe",
+      "steps": 5816,
+      "distanceKm": 4.69
+    },
+    {
+      "date": "2026-12-03",
+      "receivedAt": "2026-12-04T19:15:16.781Z",
+      "source": "healthpipe",
+      "steps": 1739,
+      "distanceKm": 1.37
+    },
+    {
+      "date": "2026-12-04",
+      "receivedAt": "2026-12-04T19:15:16.843Z",
+      "source": "healthpipe",
+      "steps": 4310,
+      "distanceKm": 3.62
+    },
+    {
+      "date": "2026-12-05",
+      "receivedAt": "2026-12-04T19:15:16.903Z",
+      "source": "healthpipe"
     }
   ]
 }
