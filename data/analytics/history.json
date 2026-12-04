@@ -41565,6 +41565,32 @@
           "weight": 0.15
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "chronologicalAge": 26,
+      "biologicalAge": 41,
+      "deltaYears": 15,
+      "markers": [
+        {
+          "marker": "Walking speed (gait)",
+          "value": 1.1830268199233718,
+          "markerAge": 62.46487867177522,
+          "weight": 0.2
+        },
+        {
+          "marker": "Heart rate variability",
+          "value": 40.58363365079365,
+          "markerAge": 39.41636634920635,
+          "weight": 0.2
+        },
+        {
+          "marker": "Resting heart rate",
+          "value": 65.33333333333333,
+          "markerAge": 31.666666666666643,
+          "weight": 0.15
+        }
+      ]
     }
   ]
 }
