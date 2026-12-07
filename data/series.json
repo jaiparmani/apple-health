@@ -47561,7 +47561,7 @@
     },
     {
       "date": "2026-12-02",
-      "receivedAt": "2026-12-04T19:16:37.639Z",
+      "receivedAt": "2026-12-07T05:25:57.217Z",
       "source": "healthpipe",
       "steps": 5816,
       "activeEnergy": 503.19409258905745,
@@ -47606,7 +47606,7 @@
         "sleepHeartRateMin": 49,
         "sleepHeartRateAvg": 57.30226666666667,
         "sleepRespiratoryRate": 16.057692307692307,
-        "PhysicalEffort": 3.831,
+        "PhysicalEffort": 3.81,
         "SixMinuteWalkTestDistance": 500,
         "StairAscentSpeed": 0.318,
         "StairDescentSpeed": 0.394,
