@@ -47722,7 +47722,7 @@
     },
     {
       "date": "2026-12-05",
-      "receivedAt": "2026-12-07T05:28:08.384Z",
+      "receivedAt": "2026-12-07T05:29:10.543Z",
       "source": "healthpipe",
       "steps": 1420,
       "activeEnergy": 20.521,
@@ -47744,17 +47744,19 @@
     },
     {
       "date": "2026-12-06",
-      "receivedAt": "2026-12-07T05:27:11.712Z",
+      "receivedAt": "2026-12-07T05:29:10.571Z",
       "source": "healthpipe",
       "steps": 5529,
+      "activeEnergy": 710.96,
       "distanceKm": 4.53,
       "distanceCyclingKm": 9.39
     },
     {
       "date": "2026-12-07",
-      "receivedAt": "2026-12-07T05:27:11.910Z",
+      "receivedAt": "2026-12-07T05:29:10.593Z",
       "source": "healthpipe",
       "steps": 2472,
+      "activeEnergy": 440.11,
       "distanceKm": 1.97
     }
   ]
