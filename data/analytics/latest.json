@@ -1,13 +1,13 @@
 {
   "date": "2026-12-07",
   "chronologicalAge": 26,
-  "biologicalAge": 38.1,
-  "deltaYears": 12.1,
+  "biologicalAge": 37.5,
+  "deltaYears": 11.5,
   "markers": [
     {
       "marker": "Walking speed (gait)",
-      "value": 1.1156147716530782,
-      "markerAge": 66.95901522312812,
+      "value": 1.142113202849378,
+      "markerAge": 65.1924531433748,
       "weight": 0.2
     },
     {
