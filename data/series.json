@@ -47667,7 +47667,7 @@
     },
     {
       "date": "2026-12-04",
-      "receivedAt": "2026-12-04T19:16:52.187Z",
+      "receivedAt": "2026-12-08T17:46:08.513Z",
       "source": "healthpipe",
       "steps": 4310,
       "activeEnergy": 818.6610175596354,
@@ -47713,7 +47713,7 @@
       "exerciseMinutesGoal": 30,
       "standHoursGoal": 6,
       "extra": {
-        "PhysicalEffort": 3.28,
+        "PhysicalEffort": 3.274,
         "EstimatedWorkoutEffortScore": 3,
         "StairAscentSpeed": 0.256,
         "StairDescentSpeed": 0.224,
@@ -47722,16 +47722,20 @@
     },
     {
       "date": "2026-12-05",
-      "receivedAt": "2026-12-07T05:29:10.543Z",
+      "receivedAt": "2026-12-08T17:46:09.357Z",
       "source": "healthpipe",
       "steps": 1420,
       "activeEnergy": 20.521,
       "distanceKm": 1.12,
       "distanceCyclingKm": 0.98,
-      "heartRateAvg": 70,
-      "heartRateMin": 69,
-      "heartRateMax": 71,
-      "hrZone1Min": 3,
+      "walkingSpeed": 1.024,
+      "walkingStepLength": 63,
+      "walkingAsymmetryPct": 0.06,
+      "walkingDoubleSupportPct": 0.298,
+      "heartRateAvg": 75.00609234042554,
+      "heartRateMin": 47,
+      "heartRateMax": 108,
+      "hrZone1Min": 785.6,
       "hrZone2Min": 0,
       "hrZone3Min": 0,
       "hrZone4Min": 0,
@@ -47740,24 +47744,64 @@
       "standHours": 1,
       "activeEnergyGoal": 360,
       "exerciseMinutesGoal": 30,
-      "standHoursGoal": 6
+      "standHoursGoal": 6,
+      "extra": {
+        "PhysicalEffort": 2.744
+      }
     },
     {
       "date": "2026-12-06",
-      "receivedAt": "2026-12-07T05:29:10.571Z",
+      "receivedAt": "2026-12-08T17:46:09.766Z",
       "source": "healthpipe",
       "steps": 5529,
       "activeEnergy": 710.96,
+      "basalEnergy": 2224.58,
       "distanceKm": 4.53,
-      "distanceCyclingKm": 9.39
+      "distanceCyclingKm": 9.39,
+      "daylightMinutes": 234,
+      "walkingSpeed": 1.0883333333333332,
+      "walkingStepLength": 65,
+      "walkingAsymmetryPct": 0,
+      "walkingDoubleSupportPct": 0.2962999999999999,
+      "heartRateAvg": 98.7723387596899,
+      "heartRateMin": 40,
+      "heartRateMax": 116,
+      "hrZone1Min": 471.9,
+      "hrZone2Min": 4.5,
+      "hrZone3Min": 0,
+      "hrZone4Min": 0,
+      "hrZone5Min": 0,
+      "extra": {
+        "PhysicalEffort": 4.582
+      }
     },
     {
       "date": "2026-12-07",
-      "receivedAt": "2026-12-07T05:29:10.593Z",
+      "receivedAt": "2026-12-08T17:46:10.268Z",
       "source": "healthpipe",
       "steps": 2472,
       "activeEnergy": 440.11,
-      "distanceKm": 1.97
+      "basalEnergy": 992.16,
+      "distanceKm": 1.97,
+      "daylightMinutes": 8,
+      "walkingSpeed": 1.42,
+      "walkingStepLength": 77,
+      "walkingAsymmetryPct": 0.015,
+      "walkingDoubleSupportPct": 0.271,
+      "heartRateAvg": 92.95212873563219,
+      "heartRateMin": 50,
+      "heartRateMax": 127,
+      "hrZone1Min": 500.9,
+      "hrZone2Min": 10,
+      "hrZone3Min": 0,
+      "hrZone4Min": 0,
+      "hrZone5Min": 0,
+      "extra": {
+        "PhysicalEffort": 3.354,
+        "EstimatedWorkoutEffortScore": 2,
+        "StairAscentSpeed": 0.422,
+        "StairDescentSpeed": 0.26
+      }
     }
   ]
 }

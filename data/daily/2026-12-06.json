@@ -1,9 +1,26 @@
 {
   "date": "2026-12-06",
-  "receivedAt": "2026-12-07T05:29:10.571Z",
+  "receivedAt": "2026-12-08T17:46:09.766Z",
   "source": "healthpipe",
   "steps": 5529,
   "activeEnergy": 710.96,
+  "basalEnergy": 2224.58,
   "distanceKm": 4.53,
-  "distanceCyclingKm": 9.39
+  "distanceCyclingKm": 9.39,
+  "daylightMinutes": 234,
+  "walkingSpeed": 1.0883333333333332,
+  "walkingStepLength": 65,
+  "walkingAsymmetryPct": 0,
+  "walkingDoubleSupportPct": 0.2962999999999999,
+  "heartRateAvg": 98.7723387596899,
+  "heartRateMin": 40,
+  "heartRateMax": 116,
+  "hrZone1Min": 471.9,
+  "hrZone2Min": 4.5,
+  "hrZone3Min": 0,
+  "hrZone4Min": 0,
+  "hrZone5Min": 0,
+  "extra": {
+    "PhysicalEffort": 4.582
+  }
 }
