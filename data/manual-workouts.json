@@ -79,6 +79,42 @@
       },
       "id": "7eb32f37-b72a-45ca-8beb-2f76e3f0a370",
       "createdAt": "2026-10-28T20:07:49.716Z"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "test",
+      "exercises": [
+        {
+          "name": "Arnold Press",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Cable Crossover",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        }
+      ],
+      "id": "b5cd45d2-c093-4fb9-9289-206754b86041",
+      "createdAt": "2026-12-16T20:01:11.773Z"
     }
   ]
 }
