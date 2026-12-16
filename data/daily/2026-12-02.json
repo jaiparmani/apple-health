@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "receivedAt": "2026-12-16T19:58:59.344Z",
+  "receivedAt": "2026-12-16T19:59:24.363Z",
   "source": "healthpipe",
   "steps": 5816,
   "activeEnergy": 503.19409258905745,
@@ -50,6 +50,6 @@
     "StairAscentSpeed": 0.318,
     "StairDescentSpeed": 0.394,
     "AppleSleepingBreathingDisturbances": 12.329,
-    "HeadphoneAudioExposure": 43.483
+    "HeadphoneAudioExposure": 43.478
   }
 }
