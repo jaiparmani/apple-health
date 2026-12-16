@@ -47751,7 +47751,7 @@
     },
     {
       "date": "2026-12-06",
-      "receivedAt": "2026-12-16T19:58:46.251Z",
+      "receivedAt": "2026-12-16T19:59:10.797Z",
       "source": "healthpipe",
       "steps": 5529,
       "activeEnergy": 718.0249999999994,
@@ -47766,10 +47766,10 @@
       "walkingStepLength": 65,
       "walkingAsymmetryPct": 0,
       "walkingDoubleSupportPct": 0.2962999999999999,
-      "heartRateAvg": 98.7723387596899,
+      "heartRateAvg": 98.66039871465294,
       "heartRateMin": 40,
       "heartRateMax": 116,
-      "hrZone1Min": 471.9,
+      "hrZone1Min": 482.5,
       "hrZone2Min": 4.5,
       "hrZone3Min": 0,
       "hrZone4Min": 0,
@@ -47779,7 +47779,8 @@
       "exerciseMinutesGoal": 30,
       "standHoursGoal": 6,
       "extra": {
-        "PhysicalEffort": 4.582
+        "PhysicalEffort": 4.582,
+        "HeadphoneAudioExposure": 41.457
       }
     },
     {
