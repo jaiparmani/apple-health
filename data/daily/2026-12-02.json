@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
-  "receivedAt": "2026-12-07T05:27:56.665Z",
+  "receivedAt": "2026-12-16T19:58:59.344Z",
   "source": "healthpipe",
   "steps": 5816,
   "activeEnergy": 503.19409258905745,
-  "basalEnergy": 2216.78,
+  "basalEnergy": 2305.72,
   "exerciseMinutes": 22,
   "standMinutes": 89,
   "flightsClimbed": 11,
@@ -50,6 +50,6 @@
     "StairAscentSpeed": 0.318,
     "StairDescentSpeed": 0.394,
     "AppleSleepingBreathingDisturbances": 12.329,
-    "HeadphoneAudioExposure": 43.478
+    "HeadphoneAudioExposure": 43.483
   }
 }
